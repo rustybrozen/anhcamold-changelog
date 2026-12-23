@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.2.4",
-  "changelog_en": "- Fixed flash timing so photos are properly lit across more phones\n- Improved Light flare to focus on real lights and avoid unwanted glare on white surfaces\n- Simplified Lens and Color settings and refined noise balance for each camera style\n- Gallery now remembers your scroll position when returning from a photo or video\n- Cleaner viewfinder and preset selection layout\n- Smoother LCD shutter animation and cleaner About screen",
-  "changelog_vi": "- Cải thiện thời gian đánh đèn flash để ảnh chụp đủ sáng trên nhiều dòng máy hơn\n- Cải thiện hiệu ứng Light flare để tập trung vào nguồn sáng thật và giảm lóe ở vùng trắng\n- Tinh gọn mục màu sắc và ống kính, cân chỉnh lại độ nhiễu cho từng bộ màu\n- Thư viện ảnh giờ giữ nguyên vị trí cuộn khi quay lại từ xem ảnh hoặc video\n- Giao diện khung ngắm và chọn bộ màu gọn gàng hơn\n- Chuyển động màn trập LCD mượt hơn và gọn gàng hơn ở mục Giới thiệu"
+  "versionCode": 26,
+  "versionName": "1.2.5",
+  "changelog_en": "- More realistic CCD Light flare effect\n- Better lighting response and handheld feel while recording\n- Improved video recording quality and grain",
+  "changelog_vi": "- Hiệu ứng Light flare chân thực hơn\n- Phản hồi ánh sáng và cảm giác cầm quay tự nhiên hơn\n- Cải thiện chất lượng và hạt phim khi quay video"
 }
