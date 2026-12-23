@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.2.5",
-  "changelog_en": "- More realistic CCD Light flare effect\n- Better lighting response and handheld feel while recording\n- Improved video recording quality and grain",
-  "changelog_vi": "- Hiệu ứng Light flare chân thực hơn\n- Phản hồi ánh sáng và cảm giác cầm quay tự nhiên hơn\n- Cải thiện chất lượng và hạt phim khi quay video"
+  "versionCode": 27,
+  "versionName": "1.2.6",
+  "changelog_en": "- Unified Film grain control with preset-tuned color noise\n- Classic 4-step digital zoom (1x to 4x) with cleaner viewfinder\n- Smoother QQVGA photos with reduced compression artifacts",
+  "changelog_vi": "- Gộp gọn thanh Film grain với tỷ lệ nhiễu màu riêng theo từng bộ màu\n- Zoom kỹ thuật số cổ điển 4 nấc (1x đến 4x) cùng khung ngắm gọn gàng hơn\n- Ảnh QQVGA mịn hơn và giảm vết khối nén"
 }
