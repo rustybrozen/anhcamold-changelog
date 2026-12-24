@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.2.6",
-  "changelog_en": "- Unified Film grain control with preset-tuned color noise\n- Classic 4-step digital zoom (1x to 4x) with cleaner viewfinder\n- Smoother QQVGA photos with reduced compression artifacts",
-  "changelog_vi": "- Gộp gọn thanh Film grain với tỷ lệ nhiễu màu riêng theo từng bộ màu\n- Zoom kỹ thuật số cổ điển 4 nấc (1x đến 4x) cùng khung ngắm gọn gàng hơn\n- Ảnh QQVGA mịn hơn và giảm vết khối nén"
+  "versionCode": 28,
+  "versionName": "1.2.7",
+  "changelog_en": "- Improved vintage optical softness, highlight glow, and camera presets\n- Improved video recording quality and smoother viewfinder experience\n- General bug fixes and performance improvements",
+  "changelog_vi": "- Cải thiện độ mềm ống kính, hiệu ứng tỏa sáng vùng highlight và các bộ màu\n- Cải thiện chất lượng quay video và độ mượt của khung ngắm\n- Sửa lỗi và tối ưu hiệu năng chung"
 }
