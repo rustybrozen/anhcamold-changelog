@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "1.2.7",
-  "changelog_en": "- Improved vintage optical softness, highlight glow, and camera presets\n- Improved video recording quality and smoother viewfinder experience\n- General bug fixes and performance improvements",
-  "changelog_vi": "- Cải thiện độ mềm ống kính, hiệu ứng tỏa sáng vùng highlight và các bộ màu\n- Cải thiện chất lượng quay video và độ mượt của khung ngắm\n- Sửa lỗi và tối ưu hiệu năng chung"
+  "versionCode": 29,
+  "versionName": "1.2.8",
+  "changelog_en": "- Enhanced app stability, security, and Android 15/16 compatibility\n- General bug fixes and performance improvements",
+  "changelog_vi": "- Tăng cường độ ổn định, bảo mật và tương thích Android 15/16\n- Sửa lỗi và tối ưu hiệu năng chung"
 }
